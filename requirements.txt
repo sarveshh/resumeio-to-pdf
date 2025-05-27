@@ -21,7 +21,7 @@ pydantic-core==2.16.3
 pypdf==4.1.0
 pytesseract==0.3.10
 python-dotenv==1.0.1
-python-multipart==0.0.9
+python-multipart==0.0.18
 pyyaml==6.0.1
 requests==2.31.0
 ruff==0.3.0
